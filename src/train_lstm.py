@@ -15,6 +15,8 @@ from metrics import (
 
 
 ROOT = Path(__file__).resolve().parents[1]
+(ROOT / "models").mkdir(parents=True, exist_ok=True)
+(ROOT / "results").mkdir(parents=True, exist_ok=True)
 
 SEED = 42
 EPOCHS = 20

@@ -107,6 +107,13 @@ driving data or deployed in a physical vehicle.
 - Diffusion-based motion planning
 - CARLA simulation integration
 
+##
+For future code updates
+Whenever you make changes, simply run:
+git add .
+git commit -m "Describe your changes"
+git push
+
 ## Author
 
 Abdullateef Shittu

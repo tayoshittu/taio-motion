@@ -21,6 +21,8 @@ from imitation_env import (
 
 
 ROOT = Path(__file__).resolve().parents[1]
+(ROOT / "models").mkdir(parents=True, exist_ok=True)
+(ROOT / "results").mkdir(parents=True, exist_ok=True)
 
 DEVICE = torch.device(
     "cuda" if torch.cuda.is_available() else "cpu"
