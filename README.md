@@ -16,6 +16,22 @@ and imitation learning for autonomous vehicle motion.
 - Disturbance recovery testing
 - CUDA-accelerated model training
 
+## Architecture
+```mermaid
+flowchart TD
+    A[Synthetic Trajectory Dataset] --> B[Constant Velocity]
+    A --> C[LSTM]
+    A --> D[Conditional DDPM]
+    B --> E[Trajectory Evaluation]
+    C --> E
+    D --> E
+
+    F[Expert PD Controller] --> G[State-Action Demonstrations]
+    G --> H[Behaviour Cloning Policy]
+    H --> I[Closed-Loop Simulation]
+    I --> J[Disturbance Recovery Evaluation]
+```
+
 ## Trajectory Prediction Results
 
 | Model | K | ADE/minADE (m) | FDE/minFDE (m) |
